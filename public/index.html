@@ -1,43 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NeuraOps | IA Operativa para la Salud</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuraOps | Automatización IA para Clínicas en Argentina</title>
     <meta name="description"
-        content="Automatizamos clínicas privadas, centros médicos y estéticos. Ahorrá horas administrativas y aumentá tu facturación con Inteligencia Artificial.">
+        content="Automatizamos clínicas y centros estéticos en Argentina. Ahorrá 18hs semanales y aumentá tu facturación con IA. Resultados en 30 días." />
+    <meta name="keywords"
+        content="automatización clínicas argentina, IA para centros médicos, gestión clínica automatizada, software clínicas privadas" />
 
     <!-- Open Graph SEO -->
-    <meta property="og:title" content="NeuraOps | IA Operativa para Clínicas">
+    <meta property="og:title" content="NeuraOps | Automatización IA para Clínicas en Argentina" />
     <meta property="og:description"
-        content="Ahorrá horas administrativas y aumentá tu facturación con Inteligencia Artificial.">
-    <meta property="og:type" content="website">
+        content="Automatizamos clínicas y centros estéticos en Argentina. Ahorrá 18hs semanales y aumentá tu facturación con IA. Resultados en 30 días." />
+    <meta property="og:type" content="website" />
+
+    <link rel="canonical" href="https://neura-opsfinal.vercel.app/" />
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css" />
 
     <!-- Preconnect for Fonts -->
-    <link rel="preconnect" href="https://api.fontshare.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <!-- JSON-LD -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "NeuraOps",
-      "url": "https://neuraops.ai",
-      "sameAs": [
-        "https://wa.me/5492944129592"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+54-9-294-412-9592",
-        "contactType": "customer support"
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "NeuraOps",
+        "url": "https://neuraops.ai",
+        "sameAs": ["https://wa.me/5492944129592"],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+54-9-294-412-9592",
+          "contactType": "customer support"
+        }
       }
-    }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "NeuraOps",
+        "description": "Agencia de automatización IA para clínicas",
+        "address": { "@type": "PostalAddress", "addressCountry": "AR" },
+        "telephone": "+5492944129592",
+        "email": "hola@neuraops.ai",
+        "priceRange": "$$",
+        "areaServed": "Argentina"
+      }
     </script>
 </head>
 
@@ -48,7 +63,7 @@
     <nav class="navbar" id="navbar" aria-label="Navegación principal">
         <div class="container nav-container">
             <a href="#" class="nav-logo">
-                <img src="logotiponeura 1.png" alt="NeuraOps Logo">
+                <img src="logotiponeura.png" alt="NeuraOps Logo" />
                 <span>NEURAOPS</span>
             </a>
 
@@ -62,14 +77,14 @@
             </button>
 
             <div class="nav-links">
-                <a href="#servicios">Servicios</a>
+                <a href="#servicios" aria-current="page">Servicios</a>
                 <a href="#resultados">Resultados</a>
                 <a href="#clientes">Clientes</a>
                 <a href="#contacto">Contacto</a>
             </div>
 
             <div class="nav-cta">
-                <a href="#contacto" class="btn-cta-small">Agendar Demo</a>
+                <a href="#contacto" class="btn-secondary" style="padding: 8px 20px">Agendar Demo</a>
             </div>
         </div>
     </nav>
@@ -91,28 +106,36 @@
             <div class="container hero-grid">
                 <div class="hero-content" data-animate>
                     <span class="hero-badge">IA OPERATIVA PARA CLÍNICAS // v1.0</span>
-                    <h1>Tu clínica en<br><span class="text-gradient">piloto automático</span></h1>
-                    <p>Eliminamos el desorden operativo de clínicas, centros médicos y estéticos mediante automatización
-                        e IA aplicada. Menos carga manual, más tiempo para lo que importa.</p>
+                    <h1>
+                        Tu clínica en<br /><span class="text-gradient">piloto automático</span>
+                    </h1>
+                    <p>
+                        Eliminamos el desorden operativo de clínicas, centros médicos y
+                        estéticos mediante automatización e IA aplicada. Menos carga
+                        manual, más tiempo para lo que importa.
+                    </p>
 
                     <div class="hero-ctas">
                         <a href="#contacto" class="btn-primary">Automatizá tus operaciones</a>
-                        <a href="#como-funciona" class="btn-ghost">Ver cómo funciona →</a>
+                        <a href="#como-funciona" class="btn-secondary">Ver cómo funciona →</a>
                     </div>
 
                     <div class="hero-microbadges">
-                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#14B86A"
                                 stroke-width="3">
                                 <polyline points="20 6 9 17 4 12"></polyline>
-                            </svg> Sin conocimientos técnicos</span>
-                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            </svg>
+                            Sin conocimientos técnicos</span>
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#14B86A"
                                 stroke-width="3">
                                 <polyline points="20 6 9 17 4 12"></polyline>
-                            </svg> Resultados en 30 días</span>
-                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            </svg>
+                            Resultados en 30 días</span>
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#14B86A"
                                 stroke-width="3">
                                 <polyline points="20 6 9 17 4 12"></polyline>
-                            </svg> Soporte continuo</span>
+                            </svg>
+                            Soporte continuo</span>
                     </div>
                 </div>
 
@@ -155,17 +178,12 @@
             <div class="container social-inner">
                 <span class="social-label label-mono">CONFÍAN EN NEURAOPS</span>
                 <div class="social-logos">
-                    <span class="client-logo">Clínica Estética Palermo</span>
-                    <span class="logo-sep">|</span>
-                    <span class="client-logo">Centro Médico Sur</span>
-                    <span class="logo-sep">|</span>
-                    <span class="client-logo">Instituto Dermatológico</span>
-                    <span class="logo-sep">|</span>
-                    <span class="client-logo">Spa Médico BsAs</span>
-                    <span class="logo-sep">|</span>
-                    <span class="client-logo">Centro Estético Norte</span>
-                    <span class="logo-sep">|</span>
-                    <span class="client-logo">Clínica Privada del Valle</span>
+                    <div class="client-pill">Clínica Estética Palermo</div>
+                    <div class="client-pill">Centro Médico Sur</div>
+                    <div class="client-pill">Instituto Dermatológico</div>
+                    <div class="client-pill">Spa Médico BsAs</div>
+                    <div class="client-pill">Centro Estético Norte</div>
+                    <div class="client-pill">Clínica Privada del Valle</div>
                 </div>
             </div>
         </section>
@@ -176,30 +194,51 @@
                 <div class="section-header text-center" data-animate>
                     <span class="label-mono">Los números no mienten</span>
                     <h2>Resultados reales en clínicas reales</h2>
-                    <p class="text-center">Cada número representa una clínica que decidió dejar de operar en modo
-                        manual.</p>
+                    <p class="text-center">
+                        Cada número representa una clínica que decidió dejar de operar en
+                        modo manual.
+                    </p>
                 </div>
 
                 <div class="stats-grid">
-                    <div class="stat-card glass-panel" data-animate>
-                        <div class="stat-number text-gradient" data-target="340" data-suffix="%">0%</div>
-                        <div class="stat-label">Aumento en tasa de conversión de consultas a turnos</div>
+                    <div class="stat-card glass-panel" data-animate role="img"
+                        aria-label="Estadística: 340% de aumento en conversión">
+                        <div class="stat-number text-gradient" data-target="340" data-suffix="%">
+                            0%
+                        </div>
+                        <div class="stat-label">
+                            Aumento en tasa de conversión de consultas a turnos
+                        </div>
                         <div class="stat-sub">promedio en primeros 90 días</div>
                     </div>
-                    <div class="stat-card glass-panel" style="animation-delay: 0.15s" data-animate>
-                        <div class="stat-number text-gradient" data-target="2.4" data-prefix="$" data-suffix="M">$0M
+                    <div class="stat-card glass-panel" style="animation-delay: 0.15s" data-animate role="img"
+                        aria-label="Estadística: $2.4M ARS de facturación adicional generada">
+                        <div class="stat-number text-gradient" data-target="2.4" data-prefix="$" data-suffix="M">
+                            $0M
                         </div>
-                        <div class="stat-label">ARS de facturación adicional generada</div>
+                        <div class="stat-label">
+                            ARS de facturación adicional generada
+                        </div>
                         <div class="stat-sub">por cliente en los primeros 12 meses</div>
                     </div>
-                    <div class="stat-card glass-panel" style="animation-delay: 0.3s" data-animate>
-                        <div class="stat-number text-gradient" data-target="18" data-suffix="hs">0hs</div>
-                        <div class="stat-label">semanales ahorradas en gestión administrativa</div>
+                    <div class="stat-card glass-panel" style="animation-delay: 0.3s" data-animate role="img"
+                        aria-label="Estadística: 18hs semanales ahorradas en gestión administrativa">
+                        <div class="stat-number text-gradient" data-target="18" data-suffix="hs">
+                            0hs
+                        </div>
+                        <div class="stat-label">
+                            semanales ahorradas en gestión administrativa
+                        </div>
                         <div class="stat-sub">por clínica en promedio</div>
                     </div>
-                    <div class="stat-card glass-panel" style="animation-delay: 0.45s" data-animate>
-                        <div class="stat-number text-gradient" data-target="97" data-suffix="%">0%</div>
-                        <div class="stat-label">de directores satisfechos tras 90 días</div>
+                    <div class="stat-card glass-panel" style="animation-delay: 0.45s" data-animate role="img"
+                        aria-label="Estadística: 97% de directores satisfechos">
+                        <div class="stat-number text-gradient" data-target="97" data-suffix="%">
+                            0%
+                        </div>
+                        <div class="stat-label">
+                            de directores satisfechos tras 90 días
+                        </div>
                         <div class="stat-sub">con el sistema implementado</div>
                     </div>
                 </div>
@@ -218,54 +257,87 @@
                     <div class="compare-col antes" data-animate>
                         <h3>Antes de NeuraOps</h3>
                         <ul class="compare-list">
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="18" y1="6" x2="6" y2="18"></line>
                                     <line x1="6" y1="6" x2="18" y2="18"></line>
-                                </svg> Turnos perdidos por falta de seguimiento</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Turnos perdidos por falta de seguimiento
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="18" y1="6" x2="6" y2="18"></line>
                                     <line x1="6" y1="6" x2="18" y2="18"></line>
-                                </svg> Horas perdidas en tareas que puede hacer una IA</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Horas perdidas en tareas que puede hacer una IA
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="18" y1="6" x2="6" y2="18"></line>
                                     <line x1="6" y1="6" x2="18" y2="18"></line>
-                                </svg> Información dispersa en WhatsApp, papel y excel</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Información dispersa en WhatsApp, papel y excel
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="18" y1="6" x2="6" y2="18"></line>
                                     <line x1="6" y1="6" x2="18" y2="18"></line>
-                                </svg> Pacientes que no vuelven porque nadie los contactó</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Pacientes que no vuelven porque nadie los contactó
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="18" y1="6" x2="6" y2="18"></line>
                                     <line x1="6" y1="6" x2="18" y2="18"></line>
-                                </svg> Dirección sin visibilidad real de sus métricas</li>
+                                </svg>
+                                Dirección sin visibilidad real de sus métricas
+                            </li>
                         </ul>
                     </div>
                     <div class="compare-col con" data-animate style="animation-delay: 0.15s">
                         <h3>Con NeuraOps</h3>
                         <ul class="compare-list">
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg> Confirmación y recordatorio automático de turnos</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Confirmación y recordatorio automático de turnos
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg> Seguimiento post-consulta sin intervención humana</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Seguimiento post-consulta sin intervención humana
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg> Panel centralizado con toda la información</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Panel centralizado con toda la información
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg> Reactivación automática de pacientes inactivos</li>
-                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                </svg>
+                                Reactivación automática de pacientes inactivos
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg> Dashboard en tiempo real para tomar decisiones</li>
+                                </svg>
+                                Dashboard en tiempo real para tomar decisiones
+                            </li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="compare-highlight glass-panel" data-animate>
-                    <p>Ayudamos a clínicas privadas, centros médicos y centros estéticos que tienen procesos
-                        administrativos lentos, tareas manuales y desorden operativo a optimizar su gestión mediante
-                        automatización y sistemas digitales simples y eficientes.</p>
+                    <p>
+                        Ayudamos a clínicas privadas, centros médicos y centros estéticos
+                        que tienen procesos administrativos lentos, tareas manuales y
+                        desorden operativo a optimizar su gestión mediante automatización
+                        y sistemas digitales simples y eficientes.
+                    </p>
                 </div>
             </div>
         </section>
@@ -275,7 +347,9 @@
             <div class="container">
                 <div class="section-header" data-animate>
                     <span class="label-mono">Lo que implementamos</span>
-                    <h2 style="font-family: var(--font-michroma)">Sistemas adaptados a tu clínica</h2>
+                    <h2 style="font-family: var(--font-michroma)">
+                        Sistemas adaptados a tu clínica
+                    </h2>
                 </div>
 
                 <div class="services-grid">
@@ -288,8 +362,11 @@
                             </path>
                         </svg>
                         <h3>Automatización Operativa</h3>
-                        <p>Agentes IA que gestionan confirmaciones, recordatorios, seguimientos y reactivación de
-                            pacientes. Tu clínica trabaja aunque no estés.</p>
+                        <p>
+                            Agentes IA que gestionan confirmaciones, recordatorios,
+                            seguimientos y reactivación de pacientes. Tu clínica trabaja
+                            aunque no estés.
+                        </p>
                     </div>
                     <div class="service-card sc-2" data-animate style="animation-delay: 0.15s">
                         <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -299,8 +376,10 @@
                             <line x1="12" y1="17" x2="12" y2="21"></line>
                         </svg>
                         <h3>Dashboard Centralizado</h3>
-                        <p>Panel de control con tus métricas vitales en tiempo real. Turnos, facturación, ocupación y
-                            rendimiento en un solo lugar.</p>
+                        <p>
+                            Panel de control con tus métricas vitales en tiempo real.
+                            Turnos, facturación, ocupación y rendimiento en un solo lugar.
+                        </p>
                     </div>
                     <div class="service-card sc-3" data-animate style="animation-delay: 0.3s">
                         <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -310,8 +389,11 @@
                             <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
                         </svg>
                         <h3>Sistemas Digitales</h3>
-                        <p>Reemplazamos el papel, el excel y el WhatsApp por sistemas simples y eficientes adaptados a
-                            tu clínica. Sin fricción, sin curva de aprendizaje.</p>
+                        <p>
+                            Reemplazamos el papel, el excel y el WhatsApp por sistemas
+                            simples y eficientes adaptados a tu clínica. Sin fricción, sin
+                            curva de aprendizaje.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -330,20 +412,26 @@
                     <div class="step" data-animate>
                         <div class="step-num text-gradient">01</div>
                         <h3>Diagnóstico Operativo</h3>
-                        <p>En 48hs auditamos tus procesos, identificamos cuellos de botella y definimos el mapa de
-                            automatización para tu clínica.</p>
+                        <p>
+                            En 48hs auditamos tus procesos, identificamos cuellos de botella
+                            y definimos el mapa de automatización para tu clínica.
+                        </p>
                     </div>
                     <div class="step" data-animate style="animation-delay: 0.2s">
                         <div class="step-num text-gradient">02</div>
                         <h3>Diseño e Implementación</h3>
-                        <p>Configuramos los agentes IA y los sistemas digitales adaptados a tu flujo real de trabajo.
-                            Sin disrupciones.</p>
+                        <p>
+                            Configuramos los agentes IA y los sistemas digitales adaptados a
+                            tu flujo real de trabajo. Sin disrupciones.
+                        </p>
                     </div>
                     <div class="step" data-animate style="animation-delay: 0.4s">
                         <div class="step-num text-gradient">03</div>
                         <h3>Activación y Escala</h3>
-                        <p>Tu clínica opera en modo automático desde el día 1. Nosotros monitoreamos, ajustamos y
-                            escalamos según tus resultados.</p>
+                        <p>
+                            Tu clínica opera en modo automático desde el día 1. Nosotros
+                            monitoreamos, ajustamos y escalamos según tus resultados.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -361,8 +449,11 @@
                     <div class="test-card glass-panel" data-animate>
                         <div class="quote-icon">"</div>
                         <div class="stars">★★★★★</div>
-                        <p class="test-text">Pasamos de perder el 40% de los pacientes por falta de seguimiento a tener
-                            el 100% contactado automáticamente. Es como contratar un admin que trabaja 24/7.</p>
+                        <p class="test-text">
+                            Pasamos de perder el 40% de los pacientes por falta de
+                            seguimiento a tener el 100% contactado automáticamente. Es como
+                            contratar un admin que trabaja 24/7.
+                        </p>
                         <div class="test-author">
                             <div class="avatar">VM</div>
                             <div class="author-info">
@@ -374,8 +465,11 @@
                     <div class="test-card glass-panel" data-animate style="animation-delay: 0.1s">
                         <div class="quote-icon">"</div>
                         <div class="stars">★★★★★</div>
-                        <p class="test-text">En 3 meses recuperamos la inversión. El dashboard nos da visibilidad que
-                            nunca tuvimos. Antes era todo en papel y en la cabeza de una sola persona.</p>
+                        <p class="test-text">
+                            En 3 meses recuperamos la inversión. El dashboard nos da
+                            visibilidad que nunca tuvimos. Antes era todo en papel y en la
+                            cabeza de una sola persona.
+                        </p>
                         <div class="test-author">
                             <div class="avatar">MF</div>
                             <div class="author-info">
@@ -387,8 +481,11 @@
                     <div class="test-card glass-panel" data-animate style="animation-delay: 0.2s">
                         <div class="quote-icon">"</div>
                         <div class="stars">★★★★★</div>
-                        <p class="test-text">La implementación fue en una semana y sin necesitar conocimientos técnicos.
-                            Ahora el equipo tiene 6 horas más por semana para atención al paciente.</p>
+                        <p class="test-text">
+                            La implementación fue en una semana y sin necesitar
+                            conocimientos técnicos. Ahora el equipo tiene 6 horas más por
+                            semana para atención al paciente.
+                        </p>
                         <div class="test-author">
                             <div class="avatar">CS</div>
                             <div class="author-info">
@@ -407,7 +504,10 @@
                 <div class="section-header text-center" data-animate>
                     <span class="label-mono">Calculá el costo real de operar en manual</span>
                     <h2>¿Cuánto está perdiendo tu clínica?</h2>
-                    <p class="text-center">Mové los controles y descubrí cuánto tiempo y dinero podés recuperar.</p>
+                    <p class="text-center">
+                        Mové los controles y descubrí cuánto tiempo y dinero podés
+                        recuperar.
+                    </p>
                 </div>
 
                 <div class="slider-group" data-animate>
@@ -415,7 +515,8 @@
                         <label for="turnos-slider">Turnos mensuales</label>
                         <span id="turnos-label">150 turnos/mes</span>
                     </div>
-                    <input type="range" id="turnos-slider" min="50" max="500" value="150" step="10">
+                    <input type="range" id="turnos-slider" min="50" max="500" value="150" step="10"
+                        aria-label="Turnos mensuales, mínimo 50, máximo 500" />
                 </div>
 
                 <div class="slider-group" data-animate>
@@ -423,7 +524,8 @@
                         <label for="horas-slider">Horas admin por semana</label>
                         <span id="horas-label">20 hs/semana</span>
                     </div>
-                    <input type="range" id="horas-slider" min="5" max="50" value="20" step="1">
+                    <input type="range" id="horas-slider" min="5" max="50" value="20" step="1"
+                        aria-label="Horas admin por semana, mínimo 5, máximo 50" />
                 </div>
 
                 <div class="calc-outputs" data-animate>
@@ -435,14 +537,16 @@
                         <div class="out-label">Costo actual del desorden</div>
                         <div class="out-val warn" id="out-costo">$2.9M ARS/año</div>
                     </div>
-                    <div class="out-card full">
+                    <div class="out-card">
                         <div class="out-label">Facturación potencial adicional</div>
-                        <div class="out-val text-gradient" id="out-facturacion">$1.8M ARS/año</div>
+                        <div class="out-val text-gradient" id="out-facturacion">
+                            $1.8M ARS/año
+                        </div>
                     </div>
                 </div>
 
                 <div class="text-center" data-animate>
-                    <a href="#contacto" class="btn-primary" style="display:inline-block">Quiero estos resultados →</a>
+                    <a href="#contacto" class="btn-primary" style="display: inline-block">Quiero estos resultados →</a>
                 </div>
             </div>
         </section>
@@ -457,52 +561,77 @@
 
                 <div class="faq-list">
                     <details data-animate>
-                        <summary>¿En cuánto tiempo veo resultados? <svg width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor">
+                        <summary>
+                            ¿En cuánto tiempo veo resultados?
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <polyline points="6 9 12 15 18 9"></polyline>
-                            </svg></summary>
-                        <div class="faq-content">Los primeros resultados son visibles en los primeros 30 días de
-                            activación. El ROI completo se logra en promedio en 90 días.</div>
+                            </svg>
+                        </summary>
+                        <div class="faq-content">
+                            Los primeros resultados son visibles en los primeros 30 días de
+                            activación. El ROI completo se logra en promedio en 90 días.
+                        </div>
                     </details>
                     <details data-animate>
-                        <summary>¿Necesito conocimientos técnicos? <svg width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor">
+                        <summary>
+                            ¿Necesito conocimientos técnicos?
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <polyline points="6 9 12 15 18 9"></polyline>
-                            </svg></summary>
-                        <div class="faq-content">No. Nos encargamos de toda la implementación. Tu equipo solo usa una
-                            interfaz simple, como usar WhatsApp.</div>
+                            </svg>
+                        </summary>
+                        <div class="faq-content">
+                            No. Nos encargamos de toda la implementación. Tu equipo solo usa
+                            una interfaz simple, como usar WhatsApp.
+                        </div>
                     </details>
                     <details data-animate>
-                        <summary>¿Cómo se integra con mi sistema actual? <svg width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor">
+                        <summary>
+                            ¿Cómo se integra con mi sistema actual?
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <polyline points="6 9 12 15 18 9"></polyline>
-                            </svg></summary>
-                        <div class="faq-content">Nos adaptamos a tu stack existente. Trabajamos con los sistemas que ya
-                            usás: agenda, CRM, WhatsApp Business, email.</div>
+                            </svg>
+                        </summary>
+                        <div class="faq-content">
+                            Nos adaptamos a tu stack existente. Trabajamos con los sistemas
+                            que ya usás: agenda, CRM, WhatsApp Business, email.
+                        </div>
                     </details>
                     <details data-animate>
-                        <summary>¿Qué pasa con los datos de mis pacientes? <svg width="24" height="24"
-                                viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <summary>
+                            ¿Qué pasa con los datos de mis pacientes?
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <polyline points="6 9 12 15 18 9"></polyline>
-                            </svg></summary>
-                        <div class="faq-content">Toda la información se maneja con encriptación de nivel enterprise.
-                            Cumplimos con las regulaciones de datos de salud en Argentina.</div>
+                            </svg>
+                        </summary>
+                        <div class="faq-content">
+                            Toda la información se maneja con encriptación de nivel
+                            enterprise. Cumplimos con las regulaciones de datos de salud en
+                            Argentina.
+                        </div>
                     </details>
                     <details data-animate>
-                        <summary>¿Cuál es el modelo de precios? <svg width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor">
+                        <summary>
+                            ¿Cuál es el modelo de precios?
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <polyline points="6 9 12 15 18 9"></polyline>
-                            </svg></summary>
-                        <div class="faq-content">Tenemos planes según el tamaño y necesidades de tu clínica. Agendate
-                            una llamada y te armamos una propuesta a medida.</div>
+                            </svg>
+                        </summary>
+                        <div class="faq-content">
+                            Tenemos planes según el tamaño y necesidades de tu clínica.
+                            Agendate una llamada y te armamos una propuesta a medida.
+                        </div>
                     </details>
                     <details data-animate>
-                        <summary>¿Qué pasa si el sistema falla? <svg width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor">
+                        <summary>
+                            ¿Qué pasa si el sistema falla?
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <polyline points="6 9 12 15 18 9"></polyline>
-                            </svg></summary>
-                        <div class="faq-content">Tenemos soporte continuo y monitoreo proactivo. Si algo falla, lo
-                            resolvemos antes de que lo notes.</div>
+                            </svg>
+                        </summary>
+                        <div class="faq-content">
+                            Tenemos soporte continuo y monitoreo proactivo. Si algo falla,
+                            lo resolvemos antes de que lo notes.
+                        </div>
                     </details>
                 </div>
             </div>
@@ -512,32 +641,44 @@
         <section class="section-padding" id="contacto">
             <div class="container">
                 <div class="section-header text-center" data-animate>
-                    <h2 style="font-family: var(--font-michroma)">Empezá a operar diferente</h2>
-                    <p class="text-center">Completá el formulario o escribinos directo por WhatsApp. Respondemos en
-                        menos de 24 horas.</p>
+                    <h2 style="font-family: var(--font-michroma)">
+                        Empezá a operar diferente
+                    </h2>
+                    <p class="text-center">
+                        Completá el formulario o escribinos directo por WhatsApp.
+                        Respondemos en menos de 24 horas.
+                    </p>
                 </div>
 
                 <div class="contact-grid">
                     <form class="contact-form glass-panel" id="contactForm" data-animate>
                         <div class="form-group">
-                            <input type="text" class="form-control" placeholder="Nombre completo" required
-                                aria-label="Nombre completo">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" class="form-control" placeholder="Ej: Dra. Valeria M."
+                                required aria-label="Nombre completo" />
                         </div>
                         <div class="form-group">
-                            <input type="email" class="form-control" placeholder="Email profesional" required
-                                aria-label="Email profesional">
+                            <label for="email">Email profesional</label>
+                            <input type="email" id="email" class="form-control" placeholder="tu@clinica.com" required
+                                aria-label="Email profesional" />
                         </div>
                         <div class="form-group">
-                            <input type="text" class="form-control" placeholder="Nombre de la clínica" required
-                                aria-label="Nombre de la clínica">
+                            <label for="clinica">Nombre de la clínica</label>
+                            <input type="text" id="clinica" class="form-control" placeholder="Clínica Estética Palermo"
+                                required aria-label="Nombre de la clínica" />
                         </div>
                         <div class="form-group">
-                            <input type="tel" class="form-control" placeholder="+54 9 ..." required
-                                aria-label="Teléfono">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" class="form-control" placeholder="+54 9 ..." required
+                                aria-label="Teléfono" />
                         </div>
                         <div class="form-group">
-                            <select class="form-control" required aria-label="Cantidad de profesionales">
-                                <option value="" disabled selected>Cantidad de profesionales</option>
+                            <label for="profesionales">Cantidad de profesionales</label>
+                            <select id="profesionales" class="form-control" required
+                                aria-label="Cantidad de profesionales">
+                                <option value="" disabled selected>
+                                    Seleccioná una opción
+                                </option>
                                 <option value="1-5">1-5</option>
                                 <option value="6-15">6-15</option>
                                 <option value="16-30">16-30</option>
@@ -545,20 +686,26 @@
                             </select>
                         </div>
                         <div class="form-group">
-                            <textarea class="form-control" rows="4" placeholder="¿Cuál es tu principal problema?"
-                                required aria-label="Mensaje"></textarea>
+                            <label for="mensaje">¿Cuál es tu principal problema?</label>
+                            <textarea id="mensaje" class="form-control" rows="4"
+                                placeholder="Contanos brevemente qué te gustaría automatizar..." required
+                                aria-label="Mensaje"></textarea>
                         </div>
                         <div class="checkbox-group">
-                            <input type="checkbox" id="accept" required>
+                            <input type="checkbox" id="accept" required />
                             <label for="accept">Acepto recibir información sobre NeuraOps</label>
                         </div>
-                        <button type="submit" class="btn-primary btn-submit">Enviar consulta →</button>
-                        <div class="form-success" id="formSuccess">¡Recibimos tu consulta! Te contactamos en 24hs.</div>
+                        <button type="submit" class="btn-primary btn-submit">
+                            Enviar consulta →
+                        </button>
+                        <div class="form-success" id="formSuccess" role="alert">
+                            ¡Recibimos tu consulta! Te contactamos en 24hs.
+                        </div>
                     </form>
 
                     <div class="contact-info glass-panel" data-animate style="animation-delay: 0.2s">
                         <a href="https://wa.me/5492944129592?text=Hola%2C%20me%20interesa%20automatizar%20mi%20cl%C3%ADnica%20con%20NeuraOps"
-                            target="_blank" class="wa-block" rel="noopener">
+                            target="_blank" class="wa-block btn-whatsapp" rel="noopener noreferrer">
                             <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
                                 <path
                                     d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
@@ -567,6 +714,7 @@
                                 <h4>Escribinos por WhatsApp</h4>
                                 <p>Respuesta inmediata</p>
                             </div>
+                            <span class="sr-only">(abre en nueva pestaña)</span>
                         </a>
 
                         <div class="info-item">
@@ -596,22 +744,75 @@
 
         <!-- [12] FINAL CTA -->
         <section class="section-padding final-cta">
-            <div class="particle" style="width:4px;height:4px;top:20%;left:15%;animation-delay:0s;opacity:0.4"></div>
-            <div class="particle" style="width:3px;height:3px;top:60%;left:10%;animation-delay:1s;opacity:0.6"></div>
-            <div class="particle" style="width:4px;height:4px;top:80%;left:30%;animation-delay:2s;opacity:0.3"></div>
-            <div class="particle" style="width:2px;height:2px;top:30%;right:20%;animation-delay:0.5s;opacity:0.5"></div>
-            <div class="particle" style="width:4px;height:4px;top:70%;right:15%;animation-delay:1.5s;opacity:0.4"></div>
-            <div class="particle" style="width:3px;height:3px;top:40%;right:30%;animation-delay:2.5s;opacity:0.6"></div>
+            <div class="particle" style="
+            width: 4px;
+            height: 4px;
+            top: 20%;
+            left: 15%;
+            animation-delay: 0s;
+            opacity: 0.4;
+          "></div>
+            <div class="particle" style="
+            width: 3px;
+            height: 3px;
+            top: 60%;
+            left: 10%;
+            animation-delay: 1s;
+            opacity: 0.6;
+          "></div>
+            <div class="particle" style="
+            width: 4px;
+            height: 4px;
+            top: 80%;
+            left: 30%;
+            animation-delay: 2s;
+            opacity: 0.3;
+          "></div>
+            <div class="particle" style="
+            width: 2px;
+            height: 2px;
+            top: 30%;
+            right: 20%;
+            animation-delay: 0.5s;
+            opacity: 0.5;
+          "></div>
+            <div class="particle" style="
+            width: 4px;
+            height: 4px;
+            top: 70%;
+            right: 15%;
+            animation-delay: 1.5s;
+            opacity: 0.4;
+          "></div>
+            <div class="particle" style="
+            width: 3px;
+            height: 3px;
+            top: 40%;
+            right: 30%;
+            animation-delay: 2.5s;
+            opacity: 0.6;
+          "></div>
 
             <div class="container" data-animate>
-                <h2 style="font-family: var(--font-michroma); font-size: 56px; margin-bottom: 24px">¿Tu clínica sigue en
-                    manual?</h2>
-                <p style="color: var(--silver-mist); font-size: 18px; margin-bottom: 40px">Cada semana que pasa es
-                    tiempo y dinero que se pierde. Empezá hoy.</p>
+                <h2 style="
+              font-family: var(--font-michroma);
+              font-size: 56px;
+              margin-bottom: 24px;
+            ">
+                    ¿Tu clínica sigue en manual?
+                </h2>
+                <p style="
+              color: var(--silver-mist);
+              font-size: 18px;
+              margin-bottom: 40px;
+            ">
+                    Cada semana que pasa es tiempo y dinero que se pierde. Empezá hoy.
+                </p>
                 <div class="hero-ctas" style="justify-content: center">
                     <a href="#contacto" class="btn-primary">Automatizá ahora</a>
-                    <a href="https://wa.me/5492944129592" target="_blank" class="btn-ghost" rel="noopener">Hablar por
-                        WhatsApp</a>
+                    <a href="https://wa.me/5492944129592" target="_blank" class="btn-secondary"
+                        rel="noopener noreferrer">Hablar por WhatsApp<span class="sr-only">(abre en nueva
+                            pestaña)</span></a>
                 </div>
             </div>
         </section>
@@ -623,7 +824,7 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="#" class="nav-logo">
-                        <img src="logotiponeura 1.png" alt="NeuraOps Logo" loading="lazy">
+                        <img src="logotiponeura 1.png" alt="NeuraOps Logo" loading="lazy" />
                         <span>NEURAOPS</span>
                     </a>
                     <p>IA operativa para la salud</p>
@@ -648,22 +849,26 @@
                     <h4>Contacto</h4>
                     <ul>
                         <li><a href="mailto:hola@neuraops.ai">hola@neuraops.ai</a></li>
-                        <li><a href="https://wa.me/5492944129592" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li>
+                            <a href="https://wa.me/5492944129592" target="_blank"
+                                rel="noopener noreferrer">WhatsApp<span class="sr-only">(abre en nueva
+                                    pestaña)</span></a>
+                        </li>
                     </ul>
-                    <a href="#contacto" class="btn-cta-small" style="display:inline-block;margin-top:16px">Agendar
-                        demo</a>
+                    <a href="#contacto" class="btn-secondary"
+                        style="display: inline-block; margin-top: 16px; padding: 8px 20px">Agendar demo</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2025 NeuraOps. Todos los derechos reservados.</p>
+                <p>© 2026 NeuraOps. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
 
     <!-- FLOATING WA BUTTON -->
-    <a href="https://wa.me/5492944129592" target="_blank" class="float-wa" rel="noopener"
-        aria-label="Chateá con nosotros">
-        <span class="tooltip">Chateá con nosotros</span>
+    <a href="https://wa.me/5492944129592" target="_blank" class="float-wa" rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp" role="link" aria-describedby="wa-tooltip">
+        <span class="tooltip" role="tooltip" id="wa-tooltip">Chateá con nosotros</span>
         <svg viewBox="0 0 24 24">
             <path
                 d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
